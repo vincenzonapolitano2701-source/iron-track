@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111511"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.svg">
+<title>IRON TRACK</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">IRON <span>TRACK</span></div><div class="sub">HYPERTROPHY LOGBOOK</div></header>
+<main>
+<nav id="tabs"><button class="active" data-tab="workout">Allenamento</button><button data-tab="history">Storico</button><button data-tab="backup">Dati</button></nav>
+<section id="workout" class="panel">
+<div class="row"><h1>Le tue schede</h1><select id="daySelect"></select></div>
+<div id="dayTitle" class="muted"></div><div id="exerciseList"></div>
+</section>
+<section id="history" class="panel hidden"><h1>Storico</h1><div id="historyList"></div></section>
+<section id="backup" class="panel hidden"><h1>Dati e backup</h1>
+<p>I dati vengono salvati localmente nel browser di questo dispositivo.</p>
+<button id="exportBtn" class="primary">Esporta backup JSON</button>
+<label class="filebtn">Ripristina backup JSON<input type="file" id="importFile" accept="application/json"></label>
+<p class="notice">L'importazione di schede da fotografia e il riconoscimento della scrittura a mano non sono ancora attivi in questa prima versione.</p>
+</section>
+</main>
+<div id="timer" class="timer hidden"><div><small>RECUPERO</small><strong id="clock">01:30</strong></div><button id="timerToggle">Pausa</button><button id="timerClose">×</button></div>
+<script src="app.js"></script>
+</body></html>
